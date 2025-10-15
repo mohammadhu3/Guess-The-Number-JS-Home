@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess The Number</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Guess The Number</h1>
+    <p>I'm thinking of a number between 1 and 20...</p>
+
+    <input type="number" id="guess" placeholder="Enter your guess" min="1" max="20">
+    <button id="checkBtn">Check</button>
+    <button id="resetBtn" class="reset">Reset</button>
+
+    <p id="message">Take a guess!</p>
+
+    <div class="scoreboard">
+      <p>Attempts: <span id="attempts">0</span></p>
+      <p>Best Score: <span id="best">—</span></p>
+    </div>
+  </div>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
